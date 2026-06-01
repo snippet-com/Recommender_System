@@ -1,0 +1,240 @@
+[
+  {
+    "title": "Interstellar",
+    "genres": ["Sci-Fi", "Adventure", "Drama"],
+    "year": 2014,
+    "rating": 8.7,
+    "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival."
+  },
+  {
+    "title": "Inception",
+    "genres": ["Sci-Fi", "Action", "Thriller"],
+    "year": 2010,
+    "rating": 8.8,
+    "description": "A thief who steals corporate secrets through dream-sharing technology is given the task of planting an idea."
+  },
+  {
+    "title": "The Dark Knight",
+    "genres": ["Action", "Crime", "Drama"],
+    "year": 2008,
+    "rating": 9.0,
+    "description": "Batman faces the Joker, a criminal mastermind who seeks to create chaos in Gotham City."
+  },
+  {
+    "title": "The Matrix",
+    "genres": ["Sci-Fi", "Action", "Thriller"],
+    "year": 1999,
+    "rating": 8.7,
+    "description": "A computer hacker discovers the reality he lives in is a simulated world controlled by machines."
+  },
+  {
+    "title": "Pulp Fiction",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 1994,
+    "rating": 8.9,
+    "description": "The lives of two hitmen, a boxer, a gangster, and his wife intertwine in a series of tales."
+  },
+  {
+    "title": "The Shawshank Redemption",
+    "genres": ["Drama", "Crime"],
+    "year": 1994,
+    "rating": 9.3,
+    "description": "Two imprisoned men bond over years, finding solace and eventual redemption through acts of decency."
+  },
+  {
+    "title": "Avengers: Endgame",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 2019,
+    "rating": 8.4,
+    "description": "The Avengers assemble to reverse Thanos's actions and restore order to the universe."
+  },
+  {
+    "title": "Forrest Gump",
+    "genres": ["Drama", "Romance", "Comedy"],
+    "year": 1994,
+    "rating": 8.8,
+    "description": "The presidencies of Kennedy and Johnson through the eyes of an Alabama man with an extraordinary life."
+  },
+  {
+    "title": "The Godfather",
+    "genres": ["Crime", "Drama"],
+    "year": 1972,
+    "rating": 9.2,
+    "description": "The powerful patriarch of an organized crime dynasty transfers control to his reluctant son."
+  },
+  {
+    "title": "Gladiator",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2000,
+    "rating": 8.5,
+    "description": "A Roman general becomes a slave, then a gladiator, seeking vengeance against the emperor."
+  },
+  {
+    "title": "The Lion King",
+    "genres": ["Animation", "Adventure", "Drama"],
+    "year": 1994,
+    "rating": 8.5,
+    "description": "A young lion prince flees his kingdom after his father's murder, only to learn the true meaning of responsibility."
+  },
+  {
+    "title": "Toy Story",
+    "genres": ["Animation", "Adventure", "Comedy"],
+    "year": 1995,
+    "rating": 8.3,
+    "description": "A cowboy doll is threatened by the arrival of a flashier spaceman action figure."
+  },
+  {
+    "title": "Titanic",
+    "genres": ["Drama", "Romance"],
+    "year": 1997,
+    "rating": 7.9,
+    "description": "A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the ill-fated R.M.S. Titanic."
+  },
+  {
+    "title": "Jurassic Park",
+    "genres": ["Adventure", "Sci-Fi", "Thriller"],
+    "year": 1993,
+    "rating": 8.2,
+    "description": "A pragmatic paleontologist visits a theme park of cloned dinosaurs that goes out of control."
+  },
+  {
+    "title": "Star Wars: A New Hope",
+    "genres": ["Sci-Fi", "Adventure", "Action"],
+    "year": 1977,
+    "rating": 8.6,
+    "description": "A young farm boy joins a rebellion to defeat a powerful empire threatening the galaxy."
+  },
+  {
+    "title": "The Silence of the Lambs",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 1991,
+    "rating": 8.6,
+    "description": "A young FBI cadet seeks the help of an imprisoned cannibal killer to catch another serial killer."
+  },
+  {
+    "title": "Schindler's List",
+    "genres": ["Biography", "Drama", "History"],
+    "year": 1993,
+    "rating": 9.0,
+    "description": "In German-occupied Poland, a businessman saves the lives of more than a thousand Jewish refugees."
+  },
+  {
+    "title": "Dune",
+    "genres": ["Sci-Fi", "Adventure", "Drama"],
+    "year": 2021,
+    "rating": 8.0,
+    "description": "A noble family becomes embroiled in a war for the galaxy's most valuable asset on a desert planet."
+  },
+  {
+    "title": "Mad Max: Fury Road",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 2015,
+    "rating": 8.1,
+    "description": "In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in a desert wasteland."
+  },
+  {
+    "title": "Parasite",
+    "genres": ["Comedy", "Drama", "Thriller"],
+    "year": 2019,
+    "rating": 8.5,
+    "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy and poor families."
+  },
+  {
+    "title": "Get Out",
+    "genres": ["Horror", "Mystery", "Thriller"],
+    "year": 2017,
+    "rating": 7.7,
+    "description": "A Black man visits his white girlfriend's family estate, unraveling disturbing secrets hidden there."
+  },
+  {
+    "title": "The Revenant",
+    "genres": ["Adventure", "Drama", "Western"],
+    "year": 2015,
+    "rating": 8.0,
+    "description": "A frontiersman on a fur trading expedition fights for survival after being left for dead by his companions."
+  },
+  {
+    "title": "Blade Runner 2049",
+    "genres": ["Sci-Fi", "Drama", "Mystery"],
+    "year": 2017,
+    "rating": 8.0,
+    "description": "A young blade runner discovers a long-buried secret that could plunge society into chaos."
+  },
+  {
+    "title": "The Grand Budapest Hotel",
+    "genres": ["Comedy", "Drama", "Mystery"],
+    "year": 2014,
+    "rating": 8.1,
+    "description": "The adventures of a legendary hotel concierge and his lobby boy in a fictional European country."
+  },
+  {
+    "title": "Whiplash",
+    "genres": ["Drama", "Music"],
+    "year": 2014,
+    "rating": 8.5,
+    "description": "A promising young drummer enrolls at a cut-throat music conservatory where his ruthless teacher pushes him to his limits."
+  },
+  {
+    "title": "La La Land",
+    "genres": ["Comedy", "Drama", "Music", "Romance"],
+    "year": 2016,
+    "rating": 8.0,
+    "description": "While navigating their careers in Los Angeles, a pianist and an actress fall in love."
+  },
+  {
+    "title": "John Wick",
+    "genres": ["Action", "Crime", "Thriller"],
+    "year": 2014,
+    "rating": 7.4,
+    "description": "An ex-hitman comes out of retirement to track down the gangsters who took everything from him."
+  },
+  {
+    "title": "Arrival",
+    "genres": ["Sci-Fi", "Drama", "Mystery"],
+    "year": 2016,
+    "rating": 7.9,
+    "description": "A linguist works with the military to communicate with alien lifeforms after twelve mysterious spacecraft appear around the world."
+  },
+  {
+    "title": "Spirited Away",
+    "genres": ["Animation", "Adventure", "Family"],
+    "year": 2001,
+    "rating": 8.6,
+    "description": "A young girl wanders into a world ruled by gods, witches, and monsters and must find a way to escape."
+  },
+  {
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "genres": ["Drama", "Romance", "Sci-Fi"],
+    "year": 2004,
+    "rating": 8.3,
+    "description": "When their relationship turns sour, a couple undergoes a procedure to have each other erased from their memories."
+  },
+  {
+    "title": "The Prestige",
+    "genres": ["Drama", "Mystery", "Sci-Fi", "Thriller"],
+    "year": 2006,
+    "rating": 8.5,
+    "description": "Two magicians engage in a bitter rivalry that leads to dangerous obsession and tragic consequences."
+  },
+  {
+    "title": "No Country for Old Men",
+    "genres": ["Crime", "Drama", "Thriller", "Western"],
+    "year": 2007,
+    "rating": 8.2,
+    "description": "Violence and mayhem ensue after a hunter stumbles upon a dead drug deal in the desert."
+  },
+  {
+    "title": "Her",
+    "genres": ["Drama", "Romance", "Sci-Fi"],
+    "year": 2013,
+    "rating": 8.0,
+    "description": "A lonely writer develops an unlikely relationship with an operating system designed to meet his every need."
+  },
+  {
+    "title": "District 9",
+    "genres": ["Sci-Fi", "Action", "Drama"],
+    "year": 2009,
+    "rating": 7.9,
+    "description": "An alien race is forced to live in slum-like conditions on Earth as a government agent races to prevent war."
+  }
+]
